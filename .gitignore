@@ -2,3 +2,4 @@
 __pycache__/
 stored_data/
 venv/
+.DS_Store
